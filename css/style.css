@@ -1576,8 +1576,47 @@ p.lead {
         display: none;
     }
 
+    .header-whatsapp-btn {
+        display: none !important;
+    }
+
     .mobile-menu-trigger {
         display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+        min-height: 40px;
+        flex-shrink: 0;
+        touch-action: manipulation;
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    .mobile-menu-trigger:hover,
+    .mobile-menu-trigger:focus-visible,
+    .mobile-menu-trigger:active {
+        transform: none !important;
+        background-color: rgba(38, 56, 47, 0.1);
+    }
+
+    .header-actions {
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+        flex-shrink: 0;
+    }
+
+    .header-actions .icon-btn {
+        touch-action: manipulation;
+        -webkit-tap-highlight-color: transparent;
+        flex-shrink: 0;
+    }
+
+    .header-actions .icon-btn:hover,
+    .header-actions .icon-btn:focus-visible,
+    .header-actions .icon-btn:active {
+        transform: none !important;
     }
 
     .brand-logo-text .logo-title {
@@ -1649,7 +1688,7 @@ p.lead {
     }
 
     .header-actions {
-        gap: 0.65rem;
+        gap: 0.5rem;
     }
 
     .products-grid {
@@ -1732,18 +1771,10 @@ p.lead {
     }
 
     .header-actions .icon-btn {
-        width: 36px;
-        height: 36px;
-    }
-
-    .header-whatsapp-btn {
-        padding: 6px 10px;
-        font-size: 0.75rem;
-        gap: 0.35rem;
-    }
-
-    .header-whatsapp-btn .btn-text {
-        display: none;
+        width: 38px;
+        height: 38px;
+        min-width: 38px;
+        min-height: 38px;
     }
 
     .hero-caption {
@@ -1752,8 +1783,10 @@ p.lead {
     }
 
     .mobile-menu-trigger {
-        width: 36px;
-        height: 36px;
+        width: 38px;
+        height: 38px;
+        min-width: 38px;
+        min-height: 38px;
     }
 }
 
