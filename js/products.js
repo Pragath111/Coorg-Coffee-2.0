@@ -18,10 +18,10 @@ const PRODUCTS_DATA = [
             "500g": 510,
             "1kg": 930
         },
-        image: "assets/images/product-coffee-filter.png",
+        image: "assets/images/product-coffee-filter.webp",
         gallery: [
-            "assets/images/product-coffee-filter.png",
-            "assets/images/hero.png"
+            "assets/images/product-coffee-filter.webp",
+            "assets/images/hero.webp"
         ],
         shortDesc: "Traditional daily-brew Coorg estate coffee powder with rich aroma, balanced roast, and deep flavor.",
         fullDesc: "Crafted from hand-selected shade-grown coffee beans cultivated in the high-altitude estates of Kodagu. Slow roasted to a medium-dark profile, offering an earthy aroma, rich body, and smooth chocolatey finish perfect for everyday brewing.",
@@ -44,10 +44,10 @@ const PRODUCTS_DATA = [
             "500g": 570,
             "1kg": 990
         },
-        image: "assets/images/product-coffee-filter.png",
+        image: "assets/images/product-coffee-filter.webp",
         gallery: [
-            "assets/images/product-coffee-filter.png",
-            "assets/images/hero.png"
+            "assets/images/product-coffee-filter.webp",
+            "assets/images/hero.webp"
         ],
         shortDesc: "Authentic 80:20 Arabica-Robusta blend with chicory crafted specifically for South Indian brass filter coffee.",
         fullDesc: "Sourced directly from shade-grown high-altitude plantations in Somwarpet and Madikeri. Ground to a medium-fine consistency for traditional South Indian brass filters. Yields a thick, aromatic decoction with velvety crema, caramel undertones, and robust strength.",
@@ -69,10 +69,10 @@ const PRODUCTS_DATA = [
         weightPrices: {
             "1kg": 1300
         },
-        image: "assets/images/product-coffee-filter.png",
+        image: "assets/images/product-coffee-filter.webp",
         gallery: [
-            "assets/images/product-coffee-filter.png",
-            "assets/images/hero.png"
+            "assets/images/product-coffee-filter.webp",
+            "assets/images/hero.webp"
         ],
         shortDesc: "100% Pure single-origin high-altitude Arabica plantation coffee powder with delicate aroma and subtle sweetness.",
         fullDesc: "Handpicked from mist-covered estate heights above 1,200 meters in Kodagu. 100% pure shade-grown Arabica beans, gently roasted to preserve delicate floral fragrance, bright notes of wild honey, and a silky smooth finish with zero harshness.",
@@ -95,10 +95,10 @@ const PRODUCTS_DATA = [
             "500g": 550,
             "1kg": 1000
         },
-        image: "assets/images/product-pepper-powder.png",
+        image: "assets/images/product-pepper-powder.webp",
         gallery: [
-            "assets/images/product-pepper-powder.png",
-            "assets/images/product-pepper-whole.png"
+            "assets/images/product-pepper-powder.webp",
+            "assets/images/product-pepper-whole.webp"
         ],
         shortDesc: "Freshly stone-ground Coorg black pepper powder packed with volatile oils and fiery highland aroma.",
         fullDesc: "Ground in micro-batches from freshly harvested Coorg whole peppercorns. Cold stone-ground to prevent heat buildup and preserve natural essential oils. Imparts clean, lingering heat and a sharp, fragrant punch to stews, eggs, roasts, and soups.",
@@ -121,10 +121,10 @@ const PRODUCTS_DATA = [
             "500g": 450,
             "1kg": 900
         },
-        image: "assets/images/product-pork-masala.png",
+        image: "assets/images/product-pork-masala.webp",
         gallery: [
-            "assets/images/product-pork-masala.png",
-            "assets/images/product-sour-water.png"
+            "assets/images/product-pork-masala.webp",
+            "assets/images/product-sour-water.webp"
         ],
         shortDesc: "Authentic dark-roasted Kodava pork curry spice blend prepared by traditional heritage recipe.",
         fullDesc: "The culinary crown jewel of Kodagu. Whole coriander, cumin, mustard seeds, fenugreek, and Coorg black pepper are slow-roasted until dark and smoky, then finely ground according to centuries-old Kodava family recipes. Essential for authentic, dark, fiery Coorg Pandi Curry, mushroom roasts, and wild meat preparations.",
@@ -147,10 +147,10 @@ const PRODUCTS_DATA = [
             "500ml": 550,
             "1 Litre": 1100
         },
-        image: "assets/images/product-wild-honey.png",
+        image: "assets/images/product-wild-honey.webp",
         gallery: [
-            "assets/images/product-wild-honey.png",
-            "assets/images/story-landscape.png"
+            "assets/images/product-wild-honey.webp",
+            "assets/images/story-landscape.webp"
         ],
         shortDesc: "Raw, unheated wild forest honey gathered from high-canopy bee hives in the Brahmagiri rainforests.",
         fullDesc: "100% Raw, unfiltered honey sustainably harvested by indigenous tribal honey hunters from wild hives high in the Western Ghats rainforest canopy. Contains natural pollen, enzymes, and floral nectar from coffee blossom and wild medicinal jungle flora. Rich golden amber color with a deep, complex sweetness.",
@@ -172,10 +172,10 @@ const PRODUCTS_DATA = [
         weightPrices: {
             "Bottle": 1300
         },
-        image: "assets/images/product-sour-water.png",
+        image: "assets/images/product-sour-water.webp",
         gallery: [
-            "assets/images/product-sour-water.png",
-            "assets/images/product-pork-masala.png"
+            "assets/images/product-sour-water.webp",
+            "assets/images/product-pork-masala.webp"
         ],
         shortDesc: "Authentic slow-simmered Garcinia fruit dark vinegar reduction. The secret ingredient of Coorg cooking.",
         fullDesc: "Kachampuli is Coorg's legendary dark sour vinegar extract, made by fermenting and simmering the juice of wild Kodampuli (Panapuli / Garcinia) fruits until it turns into a thick, glossy, ruby-black reduction. Just a few drops at the end of cooking impart an exquisite sour-tangy depth to Kodava curries, fries, and gravies.",
