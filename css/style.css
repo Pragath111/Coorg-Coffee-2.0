@@ -1653,6 +1653,10 @@ p.lead {
         gap: 2.5rem;
     }
 
+    .story-grid-reverse .story-image-frame {
+        order: -1;
+    }
+
     .values-grid {
         grid-template-columns: 1fr 1fr;
     }
@@ -1728,6 +1732,28 @@ p.lead {
         padding: 1.8rem 1.4rem;
     }
 
+    .story-grid {
+        gap: 2rem;
+    }
+
+    .story-image-frame {
+        padding: 10px;
+    }
+
+    .story-image-frame img {
+        height: 280px;
+    }
+
+    .story-content h2 {
+        font-size: 1.7rem;
+    }
+
+    .story-content p {
+        font-size: 0.96rem;
+        line-height: 1.65;
+        margin-bottom: 1.1rem;
+    }
+
     .footer-grid {
         grid-template-columns: 1fr;
         gap: 2rem;
@@ -1791,6 +1817,14 @@ p.lead {
 }
 
 @media (max-width: 480px) {
+    .story-image-frame img {
+        height: 230px;
+    }
+
+    .story-content h2 {
+        font-size: 1.45rem;
+    }
+
     .products-grid {
         grid-template-columns: 1fr;
     }
