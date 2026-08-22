@@ -95,10 +95,10 @@ const PRODUCTS_DATA = [
             "500g": 550,
             "1kg": 1000
         },
-        image: "assets/images/product-cardamom-spices.png",
+        image: "assets/images/product-pepper-powder.png",
         gallery: [
-            "assets/images/product-cardamom-spices.png",
-            "assets/images/product-pepper-powder.png"
+            "assets/images/product-pepper-powder.png",
+            "assets/images/product-pepper-whole.png"
         ],
         shortDesc: "Freshly stone-ground Coorg black pepper powder packed with volatile oils and fiery highland aroma.",
         fullDesc: "Ground in micro-batches from freshly harvested Coorg whole peppercorns. Cold stone-ground to prevent heat buildup and preserve natural essential oils. Imparts clean, lingering heat and a sharp, fragrant punch to stews, eggs, roasts, and soups.",

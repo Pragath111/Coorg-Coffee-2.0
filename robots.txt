@@ -1,0 +1,13 @@
+# robots.txt for Coorg Coffee Store
+# https://coorgcoffeestore.com/
+
+User-agent: *
+Allow: /
+
+# Disallow scratch or system files if any
+Disallow: /.git/
+Disallow: /.vscode/
+Disallow: /.agents/
+
+# Sitemap Location
+Sitemap: https://coorgcoffeestore.com/sitemap.xml

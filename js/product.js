@@ -35,6 +35,9 @@ document.addEventListener("DOMContentLoaded", () => {
                             </div>
                         `).join("")}
                     </div>
+                    <p class="image-disclaimer" style="font-size:0.75rem; color:var(--beige); text-align:center; margin-top:10px; font-style:italic; letter-spacing:0.02em;">
+                        *Images are for representation only. Actual product packaging may vary.
+                    </p>
                 </div>
 
                 <!-- Specs & WhatsApp Purchase Column -->

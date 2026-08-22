@@ -66,7 +66,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         // Apply search filter
         if (currentSearch) {
-            filtered = filtered.filter(p => 
+            filtered = filtered.filter(p =>
                 p.name.toLowerCase().includes(currentSearch) ||
                 p.category.toLowerCase().includes(currentSearch) ||
                 p.shortDesc.toLowerCase().includes(currentSearch) ||
@@ -186,7 +186,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
         body.innerHTML = `
             <div style="display:grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center;">
-                <img src="${product.image}" alt="${product.name}" style="width:100%; height:320px; object-fit:cover; border:1px solid var(--border-subtle)">
+                <div>
+                    <img src="${product.image}" alt="${product.name}" style="width:100%; height:320px; object-fit:cover; border:1px solid var(--border-subtle)">
+                    <p style="font-size:0.72rem; color:rgba(33,25,20,0.55); margin-top:6px; font-style:italic; text-align:center;">
+                        *Images are for representation only. Actual product packaging may vary.
+                    </p>
+                </div>
                 <div>
                     <span class="eyebrow">${product.category} &bull; ${product.origin}</span>
                     <h2 style="font-size:1.6rem; margin-bottom:0.4rem; color:var(--forest);">${product.name}</h2>
@@ -200,13 +205,13 @@ document.addEventListener("DOMContentLoaded", () => {
                         <span style="font-size:0.75rem; font-weight:700; text-transform:uppercase; letter-spacing:0.08em; display:block; margin-bottom:6px; color:var(--forest);">Select Option:</span>
                         <div style="display:flex; gap:8px; flex-wrap:wrap;">
                             ${product.weightOptions.map(wt => {
-                                const pPrice = (product.weightPrices && product.weightPrices[wt]) ? product.weightPrices[wt] : product.price;
-                                return `
+            const pPrice = (product.weightPrices && product.weightPrices[wt]) ? product.weightPrices[wt] : product.price;
+            return `
                                     <button class="weight-btn ${wt === selectedWeight ? 'active' : ''} qv-wt-btn" data-weight="${wt}" data-price="${pPrice}" style="padding:6px 12px; font-size:0.82rem;">
                                         ${wt} &bull; ₹${pPrice}
                                     </button>
                                 `;
-                            }).join("")}
+        }).join("")}
                         </div>
                     </div>
 
@@ -228,7 +233,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 target.classList.add("active");
                 selectedWeight = target.getAttribute("data-weight");
                 selectedPrice = parseInt(target.getAttribute("data-price"), 10) || product.price;
-                
+
                 const qvPriceEl = document.getElementById("qv-price");
                 const qvWaBtn = document.getElementById("qv-wa-btn");
                 if (qvPriceEl) qvPriceEl.textContent = selectedPrice;
